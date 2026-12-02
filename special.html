@@ -3,97 +3,457 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fffaf5">
+<meta name="description" content="Explore thoughtful special gift ideas for men, women and couples at Gift Nest.">
 <title>Special Gifts | Gift Nest</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#f8fcff;color:#46566a;line-height:1.7}
-header{background:#fff;padding:15px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px rgba(70,100,130,.05)}
-.logo{height:55px;max-width:180px;object-fit:contain}
-.back{color:#526f8c;text-decoration:none;font-size:14px}
-.cover{display:block;width:100%;height:auto}
-main{max-width:900px;margin:auto;padding:40px 20px}
-h1{text-align:center;color:#526f8c;font-size:30px}
-.intro{text-align:center;color:#8493a3;margin:8px 0 28px}
-.group{background:#fff;border:1px solid #e4eff7;border-radius:16px;padding:22px;margin:22px 0}
-.group img{width:100%;max-height:410px;object-fit:contain;border-radius:12px}
-h2{color:#526f8c;margin:18px 0 8px}
-h3{color:#64758a;margin-top:14px}
-ul{padding-left:22px;margin:12px 0}
-.combo{background:#edf6fc;padding:15px;border-radius:12px;margin-top:15px}
-.combo p{margin:5px 0}
-.couples-note{background:#fff5ed;padding:17px;border-radius:12px;margin-top:12px}
-.cta{text-align:center;margin:30px 0}
-.cta a{display:inline-block;background:#789cba;color:white;text-decoration:none;padding:12px 28px;border-radius:25px}
-footer{text-align:center;padding:24px;background:#fff;color:#72869a;font-size:13px}
-@media(max-width:600px){header{padding:12px 5%}main{padding:30px 16px}}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#fffaf5;
+  color:#39495a;
+  line-height:1.7;
+}
+
+header{
+  background:#fff;
+  padding:13px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 3px 18px rgba(58,73,90,.07);
+  position:relative;
+  z-index:2;
+}
+
+.logo{
+  height:55px;
+  max-width:180px;
+  object-fit:contain;
+}
+
+.back{
+  color:#526f8c;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+}
+
+.back:hover{
+  color:#bd895e;
+}
+
+.hero{
+  max-width:1120px;
+  width:90%;
+  margin:30px auto 0;
+  padding:28px 30px;
+  min-height:260px;
+  border-radius:25px;
+  background:linear-gradient(120deg,#fff0df,#f2edff 55%,#eaf5f6);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:25px;
+  overflow:hidden;
+}
+
+.hero-content{
+  padding:12px;
+}
+
+.eyebrow{
+  color:#b78055;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.hero h1{
+  color:#526783;
+  font-size:clamp(30px,4vw,42px);
+  line-height:1.2;
+  margin:12px 0;
+}
+
+.hero p{
+  color:#778493;
+  font-size:15px;
+  max-width:430px;
+}
+
+.hero-image{
+  width:100%;
+  height:220px;
+  object-fit:contain;
+  filter:drop-shadow(0 12px 15px rgba(80,80,100,.10));
+}
+
+main{
+  max-width:1080px;
+  margin:auto;
+  padding:42px 24px;
+}
+
+.section-heading{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.section-heading h2{
+  color:#526b87;
+  font-size:26px;
+}
+
+.section-heading p{
+  color:#8995a3;
+  font-size:14px;
+  margin-top:5px;
+}
+
+.groups{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.group{
+  background:#fff;
+  border:1px solid #eee6df;
+  border-radius:21px;
+  padding:17px;
+  box-shadow:0 8px 25px rgba(74,85,105,.05);
+  overflow:hidden;
+}
+
+.group-image{
+  width:100%;
+  height:220px;
+  display:block;
+  object-fit:contain;
+  border-radius:15px;
+  background:linear-gradient(130deg,#fff6eb,#f3efff);
+}
+
+.group h2{
+  color:#526b87;
+  font-size:22px;
+  margin:17px 3px 5px;
+}
+
+.group-intro{
+  color:#7c8997;
+  font-size:14px;
+  margin:0 3px 13px;
+}
+
+.items{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 3px 16px;
+}
+
+.item{
+  background:#f8f3ed;
+  border:1px solid #f0e7df;
+  border-radius:20px;
+  padding:6px 12px;
+  color:#68798b;
+  font-size:13px;
+}
+
+.combo{
+  background:linear-gradient(120deg,#fff5eb,#f4f0fb);
+  border:1px solid #f0e7e4;
+  padding:15px;
+  border-radius:14px;
+  margin-top:12px;
+}
+
+.combo h3{
+  color:#a77955;
+  font-size:15px;
+  margin-bottom:9px;
+}
+
+.combo p{
+  color:#68798b;
+  font-size:13px;
+  margin:7px 0;
+}
+
+.combo strong{
+  color:#526b87;
+}
+
+.couples{
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:20px;
+  background:linear-gradient(115deg,#fff5eb,#f3efff);
+}
+
+.couples .group-image{
+  background:rgba(255,255,255,.65);
+}
+
+.couples-content h2{
+  color:#526b87;
+  font-size:23px;
+  margin-bottom:8px;
+}
+
+.couples-content p{
+  color:#778493;
+  font-size:14px;
+}
+
+.couples-note{
+  margin-top:15px;
+  padding:14px;
+  background:rgba(255,255,255,.75);
+  border:1px solid #eee5e5;
+  border-radius:13px;
+  color:#a77955;
+  font-size:14px;
+  font-style:italic;
+}
+
+.cta{
+  text-align:center;
+  margin:34px 0 10px;
+}
+
+.cta p{
+  color:#7d8997;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.cta a{
+  display:inline-block;
+  background:linear-gradient(110deg,#617f9e,#8199b8);
+  color:#fff;
+  text-decoration:none;
+  padding:13px 34px;
+  border-radius:30px;
+  font-size:14px;
+  font-weight:700;
+  box-shadow:0 7px 18px rgba(91,119,150,.20);
+  transition:transform .25s,box-shadow .25s;
+}
+
+.cta a:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 22px rgba(91,119,150,.25);
+}
+
+footer{
+  text-align:center;
+  padding:25px 15px;
+  background:#fff;
+  border-top:1px solid #f0e9e2;
+  color:#8491a0;
+  font-size:13px;
+}
+
+@media(max-width:700px){
+  header{
+    padding:12px 5%;
+  }
+
+  .logo{
+    height:47px;
+    max-width:145px;
+  }
+
+  .hero{
+    grid-template-columns:1fr;
+    text-align:center;
+    padding:22px 18px;
+    gap:5px;
+    margin-top:20px;
+  }
+
+  .hero-content{
+    padding:5px;
+  }
+
+  .hero p{
+    margin:auto;
+  }
+
+  .hero-image{
+    height:175px;
+  }
+
+  main{
+    padding:32px 16px;
+  }
+
+  .groups{
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+
+  .group{
+    padding:13px;
+  }
+
+  .group-image{
+    height:205px;
+  }
+
+  .couples{
+    grid-column:auto;
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .couples-content{
+    padding:4px 5px 8px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<a href="index.html"><img class="logo" src="WhatsApp%20Image%202026-11-07%20at%2010.03.25%20PM%20%281%29.jpeg" alt="Gift Nest Logo"></a>
-<a class="back" href="index.html">← Back to Home</a>
+  <a href="index.html">
+    <img class="logo"
+      src="WhatsApp%20Image%202026-11-07%20at%2010.03.25%20PM%20%281%29.jpeg"
+      alt="Gift Nest Logo">
+  </a>
+
+  <a class="back" href="index.html">← Back to Home</a>
 </header>
 
-<img class="cover" src="special_gifts.png" alt="Special Gifts">
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">Made for Your Special Someone</span>
+    <h1>Thoughtful Gifts,<br>Beautiful Connections ♡</h1>
+    <p>
+      Discover lovely surprises for the people who make
+      your everyday moments a little more special.
+    </p>
+  </div>
+
+  <img class="hero-image"
+    src="special_gifts.png"
+    alt="Special Gifts Collection">
+</section>
 
 <main>
-<h1>Special Gifts</h1>
-<p class="intro">Thoughtful little surprises for the people who matter ♡</p>
 
-<section class="group">
-<img src="special-gifts-men.png" alt="Gift Ideas for Men">
-<h2>Gifts for Men</h2>
-<p>Everyday essentials and fun little surprises.</p>
-<ul>
-<li>Wallet</li>
-<li>Belt</li>
-<li>Plain T-shirts – Black or White</li>
-<li>Remote-control toys</li>
-<li>Chocolates</li>
-</ul>
-<div class="combo">
-<h3>Combo Ideas</h3>
-<p><strong>Everyday Combo:</strong> Wallet + Belt</p>
-<p><strong>Casual Combo:</strong> T-shirt + Chocolates</p>
-<p><strong>Fun Combo:</strong> Remote-control Toy + Chocolates</p>
-</div>
-</section>
+  <div class="section-heading">
+    <h2>Find Something Special ♡</h2>
+    <p>Little surprises, thoughtfully chosen for every kind of connection.</p>
+  </div>
 
-<section class="group">
-<img src="special-gifts-women.png" alt="Gift Ideas for Women">
-<h2>Gifts for Women</h2>
-<p>Sweet, useful and thoughtful gifts for every happy moment.</p>
-<ul>
-<li>Mini teddy</li>
-<li>Hair band</li>
-<li>Small purse</li>
-<li>Water bottle</li>
-<li>Sticky notes</li>
-<li>Chocolates</li>
-</ul>
-<div class="combo">
-<h3>Combo Ideas</h3>
-<p><strong>Cute Combo:</strong> Teddy + Hair Band + Chocolates</p>
-<p><strong>Daily Use Combo:</strong> Purse + Water Bottle</p>
-<p><strong>Study Combo:</strong> Sticky Notes + Chocolates</p>
-</div>
-</section>
+  <section class="groups">
 
-<section class="group">
-<img src="special-gifts-couples.jpeg" alt="Gift Ideas for Couples">
-<h2>Gifts for Couples</h2>
-<p>Have a special idea in mind? Let's make it meaningful.</p>
-<div class="couples-note">
-<p>Share your gift idea and budget with us. We'll help source, arrange and present your gift thoughtfully.</p>
-<p><strong>Your Idea, Our Effort. Let's Make It Special.</strong></p>
-</div>
-</section>
+    <article class="group">
+      <img class="group-image"
+        src="special-gifts-men.png"
+        alt="Gift Ideas for Men">
 
-<div class="cta">
-<a href="mailto:thegiftnest@gmail.com?subject=Special%20Gifts%20Enquiry&body=Hello%20Gift%20Nest,%0A%0AGift%20category:%0APreferred%20items%20or%20ideas:%0AQuantity:%0ABudget:%0A%0AThank%20you.">Enquire Now ♡</a>
-</div>
+      <h2>Gifts for Men</h2>
+      <p class="group-intro">
+        Practical favourites and fun little surprises for his special moments.
+      </p>
+
+      <div class="items">
+        <span class="item">Wallet</span>
+        <span class="item">Belt</span>
+        <span class="item">Plain T-shirts – Black or White</span>
+        <span class="item">Remote-control Toys</span>
+        <span class="item">Chocolates</span>
+      </div>
+
+      <div class="combo">
+        <h3>🎁 Thoughtful Combo Ideas</h3>
+        <p><strong>Everyday Combo:</strong> Wallet + Belt</p>
+        <p><strong>Casual Combo:</strong> T-shirt + Chocolates</p>
+        <p><strong>Fun Combo:</strong> Remote-control Toy + Chocolates</p>
+      </div>
+    </article>
+
+    <article class="group">
+      <img class="group-image"
+        src="special-gifts-women.png"
+        alt="Gift Ideas for Women">
+
+      <h2>Gifts for Women</h2>
+      <p class="group-intro">
+        Sweet, useful and lovely little gifts to brighten her day.
+      </p>
+
+      <div class="items">
+        <span class="item">Mini Teddy</span>
+        <span class="item">Hair Band</span>
+        <span class="item">Small Purse</span>
+        <span class="item">Water Bottle</span>
+        <span class="item">Sticky Notes</span>
+        <span class="item">Chocolates</span>
+      </div>
+
+      <div class="combo">
+        <h3>🎀 Thoughtful Combo Ideas</h3>
+        <p><strong>Cute Combo:</strong> Teddy + Hair Band + Chocolates</p>
+        <p><strong>Daily Use Combo:</strong> Purse + Water Bottle</p>
+        <p><strong>Study Combo:</strong> Sticky Notes + Chocolates</p>
+      </div>
+    </article>
+
+    <article class="group couples">
+      <img class="group-image"
+        src="special-gifts-couples.jpeg"
+        alt="Gift Ideas for Couples">
+
+      <div class="couples-content">
+        <span class="eyebrow">For Two, With Love</span>
+        <h2>Gifts for Couples</h2>
+        <p>
+          Some moments deserve something truly meaningful.
+          Share your gift idea with us and explore a lovely
+          surprise for two.
+        </p>
+
+        <div class="couples-note">
+          “Your special idea deserves a thoughtful touch.” ♡
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="cta">
+    <p>
+      Have a special person or occasion in mind?
+      Tell us what you're looking for! 🎁
+    </p>
+
+    <a href="mailto:giftnest2027@gmail.com?subject=%F0%9F%8E%81%20A%20Special%20Surprise%20%7C%20Gift%20Enquiry&amp;body=Hello%20Gift%20Nest%20Team%2C%0A%0AI%20am%20looking%20for%20a%20special%20gift.%20Could%20you%20please%20help%20me%20with%20some%20lovely%20ideas%3F%0A%0A%F0%9F%8C%B8%20Name%3A%0A%F0%9F%93%9E%20Contact%20Number%3A%0A%F0%9F%8E%89%20Occasion%3A%0A%F0%9F%8E%81%20Preferred%20Gift%20Idea%3A%0A%F0%9F%94%A2%20Quantity%3A%0A%E2%9C%89%EF%B8%8F%20Special%20Note%3A%0A%0AThank%20you.%20Looking%20forward%20to%20hearing%20from%20you.%0A%0AWarm%20regards%2C%0AGift%20Nest%20Team%20%F0%9F%90%A6%0AThoughtfully%20chosen%20gifts%20for%20lovely%20moments.%20%F0%9F%8C%B7">
+      Enquire Now ♡
+    </a>
+  </section>
+
 </main>
 
-<footer>Gift Nest · Gifts for Every Happy Moment</footer>
+<footer>
+  Gift Nest · Little Gifts, Lovely Memories
+</footer>
+
 </body>
 </html>
